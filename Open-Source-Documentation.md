@@ -32,7 +32,7 @@ As a developer, you can also log issues to work on or pick up an issue logged by
 ## Uploading files  
 [Files to be included in the project need to be in this format:
 (Picture of the folder and example contents) 
-File naming convention.
+File naming convention, only certain files types, sizes and resolutions. Aspect ratio.  Use this specific file naming convention.
 Once uploaded, place a note on the issue so that we can be alerted and review it before we include in the app.]
 
 # Shout outs/thanks to contributors
