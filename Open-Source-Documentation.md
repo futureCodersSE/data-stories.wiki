@@ -18,7 +18,7 @@
 [Link to the Application]
 
 # The architecture 
-
+[Diagram etc. to go here]
 
 # How can you contribute?
 ## Ideas for analysis
@@ -30,10 +30,10 @@ We welcome ideas for analysis from anyone who would like to explore climate chan
 As a developer, you can also log issues to work on or pick up an issue logged by someone else.  Be sure to assign yourself to the issue you are working on and mark how long you estimate the job might take. 
 
 ## Uploading files  
-Files to be included in the project need to be in this format:
+[Files to be included in the project need to be in this format:
 (Picture of the folder and example contents) 
 File naming convention.
-Once uploaded, place a note on the issue so that we can be alerted and review it before we include in the app.
+Once uploaded, place a note on the issue so that we can be alerted and review it before we include in the app.]
 
 # Shout outs/thanks to contributors
 
