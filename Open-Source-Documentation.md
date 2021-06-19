@@ -13,7 +13,7 @@
 
 
 # Purpose of this project
-**futureCodersSE** are a community organisation who provide work experience to students and interns on real projects for real customers. This project was created to demonstrate how purposeful, beautiful images can be built using code. Purpose of each image is to convey a message - initially we are working with images to highlight climate change but this can expand onto other areas. 
+**futureCodersSE** are a community organisation who provide work experience to students and interns on real projects for real customers. This is a showcase project and was created to demonstrate how purposeful, beautiful images can be built using code. Purpose of each image is to convey a message - initially we are working with images to highlight climate change but this can expand onto other areas. 
 
 [Link to the Application]
 
