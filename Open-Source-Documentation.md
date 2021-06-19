@@ -13,7 +13,9 @@
 
 
 # Purpose of this project
-**futureCodersSE** are a community organisation who provide work experience to students and interns on real projects for real customers. This project was created to demonstrate how purposeful, beautiful images can be built using code. Purpose of each image is to convey a message - initially we are working with images to highlight climate change but this can expand onto other areas.
+**futureCodersSE** are a community organisation who provide work experience to students and interns on real projects for real customers. This project was created to demonstrate how purposeful, beautiful images can be built using code. Purpose of each image is to convey a message - initially we are working with images to highlight climate change but this can expand onto other areas. 
+
+[Link to the Application]
 
 # The architecture 
 
@@ -25,7 +27,10 @@ An issue template. Clearly define the information you want included in new issue
 ## Development
 
 ## Uploading files  
-
+Files to be included in the project need to be in this format:
+(Picture of the folder and example contents) 
+File naming convention.
+Once uploaded, place a note on the issue so that we can be alerted and review it before we include in the app.
 
 # Shout outs/thanks to contributors
 
