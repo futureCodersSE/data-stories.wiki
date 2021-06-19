@@ -24,6 +24,8 @@
 ## Ideas for analysis
 An issue template. Clearly define the information you want included in new issues. Details like the kind of issue being filed (bug, feature request, documentation change), OS version, browser, language/environment specifics and steps to reproduce can save you and the contributor hours of debugging. To help reporters write a helpful issue, consider including an issue template that will pre-populate a new issue with the information you expect to be included.
 
+[Issue Template](https://github.com/futureCodersSE/data-stories/issues/1)
+
 ## Development
 
 ## Uploading files  
