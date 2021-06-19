@@ -38,7 +38,7 @@ Once uploaded, place a note on the issue so that we can be alerted and review it
 # Shout outs/thanks to contributors
 
 # How to get help
-[contact details - how do we want to manage this? via automation? or link to further documentation FAQs?]
+[contact details - how do we want to manage this? via automation? or link to further documentation FAQs? Or all of these things?]
 
 # Code of conduct
 [Be nice etc.]
