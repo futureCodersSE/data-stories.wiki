@@ -22,11 +22,12 @@
 
 # How can you contribute?
 ## Ideas for analysis
-An issue template. Clearly define the information you want included in new issues. Details like the kind of issue being filed (bug, feature request, documentation change), OS version, browser, language/environment specifics and steps to reproduce can save you and the contributor hours of debugging. To help reporters write a helpful issue, consider including an issue template that will pre-populate a new issue with the information you expect to be included.
+We welcome ideas for analysis from anyone who would like to explore climate change issues. Please use the issue template to log an issue to tell us about the data that you would like to investigate and the sorts of tthings you would like to be able to understand or have the analysis show.  Please ensure to mention @futureCodersSE
 
 [Issue Template](https://github.com/futureCodersSE/data-stories/issues/1)
 
 ## Development
+As a developer, you can also log issues to work on or pick up an issue logged by someone else.  Be sure to assign yourself to the issue you are working on and mark how long you estimate the job might take. 
 
 ## Uploading files  
 Files to be included in the project need to be in this format:
